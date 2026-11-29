@@ -21,6 +21,12 @@ No entanto, ao aceder a este site, o seu navegador transmite automaticamente cer
 
 A base legal para este processamento é o Artigo 6(1)(f) do RGPD — o meu interesse legítimo em disponibilizar um site seguro e funcional.
 
+## Cookies, Publicidade e Rastreamento
+Este site:  
+- **Não utiliza cookies**  
+- **Não usa análises nem rastreamento**  
+- **Não exibe publicidade**
+
 ## Fornecedor de Alojamento
 [GitHub, Inc.](https://github.com) (EUA)  
 A GitHub e os seus subcontratantes (como as Redes de Entrega de Conteúdo) recebem o seu endereço IP e detalhes do pedido para disponibilizar o site.  
@@ -38,19 +44,13 @@ O formulário de contato apenas abre o seu programa de e-mail. Só recebo dados 
 
 O meu provedor de e-mail é **[mailbox.org](https://mailbox.org)**, operado pela Heinlein Hosting GmbH (Berlim, Alemanha). Trata os e-mails em meu nome como subcontratante; além deste prestador, não os transmito a terceiros. Apago os e-mails assim que o seu pedido estiver resolvido, salvo se obrigações legais de conservação (por exemplo, fiscais ou comerciais) ou a declaração, o exercício ou a defesa de direitos exigirem uma conservação mais longa.
 
+## Links para Outros Sites
+Os links externos (marcados com um ícone) levam a outros sites. Não sou responsável pelo conteúdo nem pelas práticas de privacidade desses sites.
+
+## Código Aberto
+O [código-fonte deste site]({{ site.website_source_url }}) é aberto. Você pode verificar por conta própria como ele funciona.
+
 ## Os Seus Direitos
 Tem o direito de aceder aos seus dados pessoais, retificá-los e apagá-los, limitar o seu tratamento e obter a portabilidade dos dados (Artigos 15–18 e 20 do RGPD). Pode opor-se a qualquer momento ao tratamento baseado no meu interesse legítimo (Artigo 21 do RGPD). Para exercer estes direitos, escreva-me para o endereço de e-mail indicado acima.
 
 Tem também o direito de apresentar uma reclamação junto de uma autoridade de controlo, em particular no Estado-Membro da UE da sua residência habitual. A autoridade responsável em relação a mim é a Autoridade Austríaca de Proteção de Dados (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).
-
-## Links para Outros Sites
-Os links externos (marcados com um ícone) levam a outros sites. Não sou responsável pelo conteúdo nem pelas práticas de privacidade desses sites.
-
-## Cookies, Publicidade e Rastreamento
-Este site:  
-- **Não utiliza cookies**  
-- **Não usa análises nem rastreamento**  
-- **Não exibe publicidade**
-
-## Código Aberto
-O [código-fonte deste site]({{ site.website_source_url }}) é aberto. Você pode verificar por conta própria como ele funciona.

@@ -14,12 +14,19 @@ Kürnbergblick 1/2
 Austria  
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
   
+
 ## What Data Is Processed
 I do not collect or store personal data from website visits myself. I also do not retain any server logs or connection data. If you contact me by email, I process your information as described in [Contact Form](#contact).
 
 However, when you access this website, your browser automatically transmits certain technical data (such as your IP address and request details) to the **hosting provider and its subprocessors**.  
 
 The legal basis for this processing is Article 6(1)(f) GDPR — my legitimate interest in providing a secure and functional website.
+
+## Cookies, Ads & Tracking
+This website:  
+- Sets **no cookies**  
+- Uses **no analytics or tracking**  
+- Shows **no advertisements**
 
 ## Hosting Provider
 [GitHub, Inc.](https://github.com) (USA)  
@@ -38,19 +45,13 @@ The contact form only opens your email program. I only receive data if you choos
 
 My email provider is **[mailbox.org](https://mailbox.org)**, operated by Heinlein Hosting GmbH (Berlin, Germany). It processes emails on my behalf as a processor; apart from that, I do not pass them on to third parties. I delete emails once your request has been resolved, unless statutory retention obligations (e.g. under tax or commercial law) or the establishment, exercise or defence of legal claims require me to keep them longer.
 
+## Links to Other Websites
+External links (marked with an icon) lead to other websites. I’m not responsible for their content or privacy practices.
+
+## Open Source
+The [source code of the website]({{ site.website_source_url }}) is open source. You can review how it works yourself.
+
 ## Your Rights
 You have the right to access, rectification, erasure and restriction of processing of your personal data, as well as the right to data portability (Articles 15–18 and 20 GDPR). You can object at any time to processing based on my legitimate interest (Article 21 GDPR). To exercise these rights, write to me at the email address above.
 
 You also have the right to lodge a complaint with a supervisory authority, in particular in the EU member state of your habitual residence. The authority responsible for me is the Austrian Data Protection Authority (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).
-
-## Links to Other Websites
-External links (marked with an icon) lead to other websites. I’m not responsible for their content or privacy practices.
-
-## Cookies, Ads & Tracking
-This website:  
-- Sets **no cookies**  
-- Uses **no analytics or tracking**  
-- Shows **no advertisements**
-
-## Open Source
-The [source code of the website]({{ site.website_source_url }}) is open source. You can review how it works yourself.

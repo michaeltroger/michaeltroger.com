@@ -21,6 +21,12 @@ Tuttavia, quando accedi a questo sito web, il tuo browser trasmette automaticame
 
 La base giuridica per questo trattamento è l’Articolo 6(1)(f) del GDPR — il mio legittimo interesse nel fornire un sito web sicuro e funzionale.
 
+## Cookie, Pubblicità & Tracciamento
+Questo sito web:  
+- Non imposta **cookie**  
+- Non utilizza **strumenti di analisi o tracciamento**  
+- Non mostra **pubblicità**
+
 ## Fornitore di Hosting
 [GitHub, Inc.](https://github.com) (USA)  
 GitHub e i suoi sub-responsabili (come le reti di distribuzione dei contenuti) ricevono il tuo indirizzo IP e i dettagli della richiesta per fornire il sito.  
@@ -38,19 +44,13 @@ Il modulo di contatto apre semplicemente il tuo programma di posta elettronica. 
 
 Il mio provider di posta elettronica è **[mailbox.org](https://mailbox.org)**, gestito da Heinlein Hosting GmbH (Berlino, Germania). Tratta le e-mail per mio conto in qualità di responsabile del trattamento; oltre a questo fornitore, non le comunico a terzi. Cancello le e-mail una volta risolta la richiesta, salvo che obblighi legali di conservazione (ad es. in materia fiscale o commerciale) o l’accertamento, l’esercizio o la difesa di diritti in sede giudiziaria richiedano di conservarle più a lungo.
 
+## Link ad Altri Siti Web
+I link esterni (contrassegnati con un’icona) conducono ad altri siti web. Non sono responsabile dei loro contenuti o delle loro pratiche sulla privacy.
+
+## Open Source
+Il [codice sorgente del sito web]({{ site.website_source_url }}) è open source. Puoi esaminarne il funzionamento autonomamente.
+
 ## I Tuoi Diritti
 Hai il diritto di accedere ai tuoi dati personali, rettificarli e cancellarli, limitarne il trattamento e ottenerne la portabilità (Articoli 15–18 e 20 del GDPR). Puoi opporti in qualsiasi momento al trattamento basato sul mio legittimo interesse (Articolo 21 del GDPR). Per esercitare questi diritti, scrivimi all’indirizzo e-mail indicato sopra.
 
 Hai inoltre il diritto di proporre reclamo a un’autorità di controllo, in particolare nello Stato membro dell’UE in cui risiedi abitualmente. L’autorità competente nei miei confronti è l’Autorità austriaca per la protezione dei dati (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).
-
-## Link ad Altri Siti Web
-I link esterni (contrassegnati con un’icona) conducono ad altri siti web. Non sono responsabile dei loro contenuti o delle loro pratiche sulla privacy.
-
-## Cookie, Pubblicità & Tracciamento
-Questo sito web:  
-- Non imposta **cookie**  
-- Non utilizza **strumenti di analisi o tracciamento**  
-- Non mostra **pubblicità**
-
-## Open Source
-Il [codice sorgente del sito web]({{ site.website_source_url }}) è open source. Puoi esaminarne il funzionamento autonomamente.

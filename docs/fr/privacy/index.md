@@ -21,6 +21,12 @@ Cependant, lorsque vous accédez à ce site web, votre navigateur transmet autom
 
 La base juridique de ce traitement est l’article 6(1)(f) du RGPD — mon intérêt légitime à fournir un site web sécurisé et fonctionnel.
 
+## Cookies, publicités et suivi
+Ce site web :  
+- Ne dépose **aucun cookie**  
+- N’utilise **aucune analyse ni suivi**  
+- N’affiche **aucune publicité**
+
 ## Fournisseur d’hébergement
 [GitHub, Inc.](https://github.com) (États-Unis)  
 GitHub et ses sous-traitants (tels que les réseaux de diffusion de contenu) reçoivent votre adresse IP et les détails de votre requête afin de délivrer le site.  
@@ -38,19 +44,13 @@ Le formulaire de contact ouvre simplement votre programme de messagerie. Je ne r
 
 Mon fournisseur de messagerie est **[mailbox.org](https://mailbox.org)**, exploité par Heinlein Hosting GmbH (Berlin, Allemagne). Il traite les e-mails pour mon compte en tant que sous-traitant ; en dehors de ce prestataire, je ne les communique à aucun tiers. Je supprime les e-mails une fois votre demande traitée, sauf si des obligations légales de conservation (par exemple fiscales ou commerciales) ou la constatation, l’exercice ou la défense de droits en justice nécessitent une conservation plus longue.
 
+## Liens vers d’autres sites web
+Les liens externes (indiqués par une icône) mènent vers d’autres sites web. Je ne suis pas responsable de leur contenu ni de leurs pratiques en matière de confidentialité.
+
+## Open Source
+Le [code source du site web]({{ site.website_source_url }}) est open source. Vous pouvez vérifier par vous-même son fonctionnement.
+
 ## Vos droits
 Vous avez le droit d’accéder à vos données personnelles, de les faire rectifier ou effacer, d’en limiter le traitement et d’en obtenir la portabilité (articles 15 à 18 et 20 du RGPD). Vous pouvez à tout moment vous opposer à un traitement fondé sur mon intérêt légitime (article 21 du RGPD). Pour exercer ces droits, écrivez-moi à l’adresse e-mail indiquée ci-dessus.
 
 Vous avez également le droit d’introduire une réclamation auprès d’une autorité de contrôle, notamment dans l’État membre de l’UE où se trouve votre résidence habituelle. L’autorité compétente à mon égard est l’Autorité autrichienne de protection des données (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).
-
-## Liens vers d’autres sites web
-Les liens externes (indiqués par une icône) mènent vers d’autres sites web. Je ne suis pas responsable de leur contenu ni de leurs pratiques en matière de confidentialité.
-
-## Cookies, publicités et suivi
-Ce site web :  
-- Ne dépose **aucun cookie**  
-- N’utilise **aucune analyse ni suivi**  
-- N’affiche **aucune publicité**
-
-## Open Source
-Le [code source du site web]({{ site.website_source_url }}) est open source. Vous pouvez vérifier par vous-même son fonctionnement.

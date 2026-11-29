@@ -21,6 +21,12 @@ Wenn Sie jedoch auf diese Website zugreifen, übermittelt Ihr Browser automatisc
 
 Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO — mein berechtigtes Interesse an der Bereitstellung einer sicheren und funktionsfähigen Website.
 
+## Cookies, Werbung & Tracking
+Diese Website:  
+- Setzt **keine Cookies**  
+- Verwendet **keine Analyse- oder Trackingtools**  
+- Zeigt **keine Werbung**
+
 ## Hosting-Anbieter
 [GitHub, Inc.](https://github.com) (USA)  
 GitHub und seine Unterauftragsverarbeiter (z. B. Content Delivery Networks) erhalten Ihre IP-Adresse und Anfragedetails, um die Website auszuliefern.  
@@ -38,19 +44,13 @@ Das Kontaktformular öffnet lediglich Ihr E-Mail-Programm. Ich erhalte Daten nur
 
 Mein E-Mail-Anbieter ist **[mailbox.org](https://mailbox.org)**, betrieben von Heinlein Hosting GmbH (Berlin, Deutschland). mailbox.org verarbeitet die E-Mails in meinem Auftrag als Auftragsverarbeiter; darüber hinaus gebe ich sie nicht an Dritte weiter. Ich lösche die E-Mails, sobald Ihre Anfrage erledigt ist, es sei denn, gesetzliche Aufbewahrungspflichten (z. B. nach Steuer- oder Handelsrecht) oder die Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erfordern eine längere Aufbewahrung.
 
+## Links zu anderen Websites
+Externe Links (mit Symbol gekennzeichnet) führen zu anderen Websites. Für deren Inhalte oder Datenschutzpraktiken bin ich nicht verantwortlich.
+
+## Open Source
+Der [Quellcode dieser Website]({{ site.website_source_url }}) ist Open Source. Sie können selbst einsehen, wie sie funktioniert.
+
 ## Ihre Rechte
 Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten sowie auf Datenübertragbarkeit (Art. 15–18 und 20 DSGVO). Sie können jederzeit Widerspruch gegen eine Verarbeitung einlegen, die auf meinem berechtigten Interesse beruht (Art. 21 DSGVO). Um diese Rechte auszuüben, schreiben Sie mir an die oben angegebene E-Mail-Adresse.
 
 Sie haben außerdem das Recht, eine Beschwerde bei einer Aufsichtsbehörde einzureichen, insbesondere in dem EU-Mitgliedstaat Ihres gewöhnlichen Aufenthalts. Für mich zuständig ist die österreichische Datenschutzbehörde ([www.dsb.gv.at](https://www.dsb.gv.at)).
-
-## Links zu anderen Websites
-Externe Links (mit Symbol gekennzeichnet) führen zu anderen Websites. Für deren Inhalte oder Datenschutzpraktiken bin ich nicht verantwortlich.
-
-## Cookies, Werbung & Tracking
-Diese Website:  
-- Setzt **keine Cookies**  
-- Verwendet **keine Analyse- oder Trackingtools**  
-- Zeigt **keine Werbung**
-
-## Open Source
-Der [Quellcode dieser Website]({{ site.website_source_url }}) ist Open Source. Sie können selbst einsehen, wie sie funktioniert.
