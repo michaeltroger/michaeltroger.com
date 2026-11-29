@@ -5,23 +5,21 @@ noindex: true
 ---
 
 # Política de Privacidad
-Última actualización: octubre de 2025
+Última actualización: noviembre de 2026
 
 ## Responsable del Tratamiento y Contacto
 Michael Troger, MSc.  
 Kürnbergblick 1/2  
 4048 Puchenau  
 Austria  
-m@troger.app  
+&#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;
 
 ## Qué Datos Se Procesan
-Yo no recopilo ni almaceno datos personales de los visitantes. Tampoco conservo registros del servidor ni datos de conexión.
+No recopilo ni almaceno datos personales derivados de las visitas a este sitio web. Tampoco conservo registros del servidor ni datos de conexión. Si me contactas por correo electrónico, trato tus datos según se describe en [Formulario de Contacto](#contact).
 
 Sin embargo, cuando accedes a este sitio web, tu navegador transmite automáticamente ciertos datos técnicos (como tu dirección IP y los detalles de la solicitud) al **proveedor de alojamiento y sus subencargados**.  
 
 La base legal para este procesamiento es el Artículo 6(1)(f) del RGPD — mi interés legítimo en proporcionar un sitio web seguro y funcional.
-
-Tienes derechos de acceso, rectificación y supresión en virtud del RGPD; sin embargo, este sitio web en sí no almacena ningún dato personal.
 
 ## Proveedor de Alojamiento
 [GitHub, Inc.](https://github.com) (EE. UU.)  
@@ -35,9 +33,15 @@ Más información:
 
 GitHub participa en el **[Marco de Privacidad de Datos entre la UE y EE. UU.](https://www.dataprivacyframework.gov)**.
 
-## Formulario de Contacto
-El formulario de contacto solo abre tu programa de correo electrónico. Solo recibo datos si decides enviarme un correo.  
-Mi proveedor de correo electrónico es **[mailbox.org](https://mailbox.org)**, operado por Heinlein Hosting GmbH (Alemania).
+## Formulario de Contacto {#contact}
+El formulario de contacto solo abre tu programa de correo electrónico. Solo recibo datos si decides enviarme un correo. Si me contactas por correo electrónico, utilizo tu dirección de correo y el contenido de tu mensaje únicamente para responder a tu consulta (base legal: Artículo 6(1)(b) del RGPD si tu consulta se refiere a un contrato o a medidas precontractuales; en los demás casos, Artículo 6(1)(f) del RGPD — mi interés legítimo en responder a consultas).
+
+Mi proveedor de correo electrónico es **[mailbox.org](https://mailbox.org)**, operado por Heinlein Hosting GmbH (Berlín, Alemania). Trata los correos en mi nombre como encargado del tratamiento; aparte de este proveedor, no los comunico a terceros. Elimino los correos cuando se ha resuelto tu consulta, salvo que deban conservarse durante más tiempo por obligaciones legales de conservación (por ejemplo, fiscales o mercantiles) o para la formulación, el ejercicio o la defensa de reclamaciones legales.
+
+## Tus Derechos
+Tienes derecho a acceder, rectificar y suprimir tus datos personales, a limitar su tratamiento y a la portabilidad de los datos (Artículos 15–18 y 20 del RGPD). Puedes oponerte en cualquier momento al tratamiento basado en mi interés legítimo (Artículo 21 del RGPD). Para ejercer estos derechos, escríbeme a la dirección de correo electrónico indicada arriba.
+
+También tienes derecho a presentar una reclamación ante una autoridad de control, en particular en el Estado miembro de la UE donde residas habitualmente. La autoridad responsable de mí es la Autoridad Austríaca de Protección de Datos (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).
 
 ## Enlaces a Otros Sitios Web
 Los enlaces externos (marcados con un ícono) conducen a otros sitios web. No soy responsable de su contenido ni de sus prácticas de privacidad.

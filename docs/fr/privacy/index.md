@@ -5,7 +5,7 @@ noindex: true
 ---
 
 # Politique de confidentialité
-Dernière mise à jour : octobre 2025
+Dernière mise à jour : novembre 2026
 
 ## Responsable du traitement et contact
 Michael Troger, MSc.  
@@ -15,14 +15,11 @@ Autriche
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
 
 ## Données traitées
-Je ne collecte ni ne stocke moi-même de données personnelles concernant les visiteurs.  
-Je ne conserve pas non plus de journaux de serveur ni de données de connexion.
+Je ne collecte ni ne stocke moi-même de données personnelles lors de la visite de ce site web. Je ne conserve pas non plus de journaux de serveur ni de données de connexion. Si vous me contactez par e-mail, je traite vos informations comme indiqué dans la section [Formulaire de contact](#contact).
 
 Cependant, lorsque vous accédez à ce site web, votre navigateur transmet automatiquement certaines données techniques (telles que votre adresse IP et les détails de la requête) au **fournisseur d’hébergement et à ses sous-traitants**.  
 
 La base juridique de ce traitement est l’article 6(1)(f) du RGPD — mon intérêt légitime à fournir un site web sécurisé et fonctionnel.
-
-Vous disposez de droits d’accès, de rectification et d’effacement en vertu du RGPD ; toutefois, ce site web ne stocke lui-même aucune donnée personnelle.
 
 ## Fournisseur d’hébergement
 [GitHub, Inc.](https://github.com) (États-Unis)  
@@ -36,9 +33,15 @@ Informations supplémentaires :
 
 GitHub participe au **[Cadre de protection des données UE–États-Unis (Data Privacy Framework)](https://www.dataprivacyframework.gov)**.
 
-## Formulaire de contact
-Le formulaire de contact ouvre simplement votre programme de messagerie. Je ne reçois des données que si vous choisissez de m’envoyer un e-mail.  
-Mon fournisseur de messagerie est **[mailbox.org](https://mailbox.org)**, exploité par Heinlein Hosting GmbH (Allemagne).
+## Formulaire de contact {#contact}
+Le formulaire de contact ouvre simplement votre programme de messagerie. Je ne reçois des données que si vous choisissez de m’envoyer un e-mail. Si vous me contactez par e-mail, j’utilise votre adresse e-mail et le contenu de votre message uniquement pour répondre à votre demande (base juridique : article 6(1)(b) du RGPD si votre demande concerne un contrat ou des mesures précontractuelles ; sinon, article 6(1)(f) du RGPD — mon intérêt légitime à répondre aux demandes).
+
+Mon fournisseur de messagerie est **[mailbox.org](https://mailbox.org)**, exploité par Heinlein Hosting GmbH (Berlin, Allemagne). Il traite les e-mails pour mon compte en tant que sous-traitant ; en dehors de ce prestataire, je ne les communique à aucun tiers. Je supprime les e-mails une fois votre demande traitée, sauf si des obligations légales de conservation (par exemple fiscales ou commerciales) ou la constatation, l’exercice ou la défense de droits en justice nécessitent une conservation plus longue.
+
+## Vos droits
+Vous avez le droit d’accéder à vos données personnelles, de les faire rectifier ou effacer, d’en limiter le traitement et d’en obtenir la portabilité (articles 15 à 18 et 20 du RGPD). Vous pouvez à tout moment vous opposer à un traitement fondé sur mon intérêt légitime (article 21 du RGPD). Pour exercer ces droits, écrivez-moi à l’adresse e-mail indiquée ci-dessus.
+
+Vous avez également le droit d’introduire une réclamation auprès d’une autorité de contrôle, notamment dans l’État membre de l’UE où se trouve votre résidence habituelle. L’autorité compétente à mon égard est l’Autorité autrichienne de protection des données (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).
 
 ## Liens vers d’autres sites web
 Les liens externes (indiqués par une icône) mènent vers d’autres sites web. Je ne suis pas responsable de leur contenu ni de leurs pratiques en matière de confidentialité.

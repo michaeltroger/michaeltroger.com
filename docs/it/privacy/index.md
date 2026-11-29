@@ -5,7 +5,7 @@ noindex: true
 ---
 
 # Informativa sulla Privacy
-Ultimo aggiornamento: Ottobre 2025
+Ultimo aggiornamento: Novembre 2026
 
 ## Titolare del Trattamento & Contatti
 Michael Troger, MSc.  
@@ -15,13 +15,11 @@ Austria
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
 
 ## Dati Trattati
-Non raccolgo né conservo personalmente dati personali sui visitatori. Inoltre, non conservo registri del server né dati di connessione.
+Non raccolgo né conservo personalmente dati personali derivanti dalle visite a questo sito web. Inoltre, non conservo registri del server né dati di connessione. Se mi contatti via e-mail, tratto i tuoi dati come descritto nella sezione [Modulo di Contatto](#contact).
 
 Tuttavia, quando accedi a questo sito web, il tuo browser trasmette automaticamente alcuni dati tecnici (come il tuo indirizzo IP e i dettagli della richiesta) al **fornitore di hosting e ai suoi sub-responsabili**.  
 
 La base giuridica per questo trattamento è l’Articolo 6(1)(f) del GDPR — il mio legittimo interesse nel fornire un sito web sicuro e funzionale.
-
-Hai diritti di accesso, rettifica e cancellazione ai sensi del GDPR; tuttavia, questo sito web non memorizza alcun dato personale.
 
 ## Fornitore di Hosting
 [GitHub, Inc.](https://github.com) (USA)  
@@ -35,9 +33,15 @@ Ulteriori informazioni:
 
 GitHub partecipa al **[Quadro per la Privacy dei Dati UE–USA](https://www.dataprivacyframework.gov)**.
 
-## Modulo di Contatto
-Il modulo di contatto apre semplicemente il tuo programma di posta elettronica. Ricevo dati solo se scegli di inviarmi un’email.  
-Il mio provider di posta elettronica è **[mailbox.org](https://mailbox.org)**, gestito da Heinlein Hosting GmbH (Germania).
+## Modulo di Contatto {#contact}
+Il modulo di contatto apre semplicemente il tuo programma di posta elettronica. Ricevo dati solo se scegli di inviarmi un’email. Se mi contatti via e-mail, utilizzo il tuo indirizzo e-mail e il contenuto del messaggio esclusivamente per rispondere alla tua richiesta (base giuridica: Articolo 6(1)(b) del GDPR se la richiesta riguarda un contratto o misure precontrattuali; negli altri casi, Articolo 6(1)(f) del GDPR — il mio legittimo interesse a rispondere alle richieste).
+
+Il mio provider di posta elettronica è **[mailbox.org](https://mailbox.org)**, gestito da Heinlein Hosting GmbH (Berlino, Germania). Tratta le e-mail per mio conto in qualità di responsabile del trattamento; oltre a questo fornitore, non le comunico a terzi. Cancello le e-mail una volta risolta la richiesta, salvo che obblighi legali di conservazione (ad es. in materia fiscale o commerciale) o l’accertamento, l’esercizio o la difesa di diritti in sede giudiziaria richiedano di conservarle più a lungo.
+
+## I Tuoi Diritti
+Hai il diritto di accedere ai tuoi dati personali, rettificarli e cancellarli, limitarne il trattamento e ottenerne la portabilità (Articoli 15–18 e 20 del GDPR). Puoi opporti in qualsiasi momento al trattamento basato sul mio legittimo interesse (Articolo 21 del GDPR). Per esercitare questi diritti, scrivimi all’indirizzo e-mail indicato sopra.
+
+Hai inoltre il diritto di proporre reclamo a un’autorità di controllo, in particolare nello Stato membro dell’UE in cui risiedi abitualmente. L’autorità competente nei miei confronti è l’Autorità austriaca per la protezione dei dati (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).
 
 ## Link ad Altri Siti Web
 I link esterni (contrassegnati con un’icona) conducono ad altri siti web. Non sono responsabile dei loro contenuti o delle loro pratiche sulla privacy.
