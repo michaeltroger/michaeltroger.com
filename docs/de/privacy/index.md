@@ -15,7 +15,7 @@ Kürnbergblick 1/2
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
 
 ## Geltungsbereich
-Diese Datenschutzerklärung gilt für die Websites **michaeltroger.com**, **pdfwallet.app** und **cyrillic.app** einschließlich aller Unterseiten. „Diese Websites“ bezeichnet in dieser Erklärung alle drei. Für die App PDFWallet selbst gilt eine eigene [Datenschutzerklärung der App](https://pdfwallet.app/de/privacy/). Für die App Kyrillisch Latein Umwandler selbst gilt eine eigene [Datenschutzerklärung der App](https://cyrillic.app/de/privacy/).
+Diese Datenschutzerklärung gilt für die Websites **michaeltroger.com**, **pdfwallet.app** und **cyrillic.app** einschließlich aller Unterseiten. „Diese Websites“ bezeichnet in dieser Erklärung alle drei. Für die Apps selbst gelten eigene Datenschutzerklärungen: [PDFWallet](https://pdfwallet.app/de/privacy/) und [Kyrillisch Latein Umwandler](https://cyrillic.app/de/privacy/).
 
 ## Welche Daten verarbeitet werden
 Bei Besuchen dieser Website erhebe oder speichere ich selbst keine personenbezogenen Daten. Ebenso speichere ich keine Serverprotokolle oder Verbindungsdaten. Wenn Sie mich per E-Mail kontaktieren, verarbeite ich Ihre Angaben wie im Abschnitt [Kontaktformular](#contact) beschrieben.

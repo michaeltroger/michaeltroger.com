@@ -15,7 +15,7 @@ Austria
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
 
 ## Ambito di Applicazione
-La presente informativa sulla privacy si applica ai siti web **michaeltroger.com**, **pdfwallet.app** e **cyrillic.app**, comprese tutte le relative sottopagine. In questa informativa, “questi siti web” si riferisce a tutti e tre. L’app PDFWallet dispone di una propria [informativa sulla privacy dell’app](https://pdfwallet.app/it/privacy/). L’app Cirillico Latino Traslitterare dispone di una propria [informativa sulla privacy dell’app](https://cyrillic.app/it/privacy/).
+La presente informativa sulla privacy si applica ai siti web **michaeltroger.com**, **pdfwallet.app** e **cyrillic.app**, comprese tutte le relative sottopagine. In questa informativa, “questi siti web” si riferisce a tutti e tre. Le app stesse dispongono di proprie informative sulla privacy: [PDFWallet](https://pdfwallet.app/it/privacy/) e [Cirillico Latino Traslitterare](https://cyrillic.app/it/privacy/).
 
 ## Dati Trattati
 Non raccolgo né conservo personalmente dati personali derivanti dalle visite a questo sito web. Inoltre, non conservo registri del server né dati di connessione. Se mi contatti via e-mail, tratto i tuoi dati come descritto nella sezione [Modulo di Contatto](#contact).

@@ -15,7 +15,7 @@ Kürnbergblick 1/2
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
 
 ## Âmbito de Aplicação
-Esta política de privacidade aplica-se aos sites **michaeltroger.com**, **pdfwallet.app** e **cyrillic.app**, incluindo todas as suas subpáginas. Nesta política, “estes sites” refere-se aos três. A aplicação PDFWallet tem a sua própria [política de privacidade da aplicação](https://pdfwallet.app/pt/privacy/). A aplicação Cirílico Latino Transliterador tem a sua própria [política de privacidade da aplicação](https://cyrillic.app/pt/privacy/).
+Esta política de privacidade aplica-se aos sites **michaeltroger.com**, **pdfwallet.app** e **cyrillic.app**, incluindo todas as suas subpáginas. Nesta política, “estes sites” refere-se aos três. As aplicações em si têm as suas próprias políticas de privacidade: [PDFWallet](https://pdfwallet.app/pt/privacy/) e [Cirílico Latino Transliterador](https://cyrillic.app/pt/privacy/).
 
 ## Que Dados São Processados
 Não recolho nem armazeno dados pessoais resultantes das visitas a este site. Também não mantenho registos de servidor ou dados de ligação. Se me contactar por e-mail, trato os seus dados conforme descrito no [Formulário de Contato](#contact).
