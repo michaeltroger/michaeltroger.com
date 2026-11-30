@@ -14,6 +14,9 @@ Kürnbergblick 1/2
 Autriche  
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
 
+## Champ d’application
+La présente politique de confidentialité s’applique aux sites web **michaeltroger.com** et **pdfwallet.app**, y compris toutes leurs sous-pages. Dans cette politique, « ce site web » désigne les deux. L’application PDFWallet elle-même dispose de sa propre [politique de confidentialité de l’application](https://pdfwallet.app/fr/privacy/).
+
 ## Données traitées
 Je ne collecte ni ne stocke moi-même de données personnelles lors de la visite de ce site web. Je ne conserve pas non plus de journaux de serveur ni de données de connexion. Si vous me contactez par e-mail, je traite vos informations comme indiqué dans la section [Formulaire de contact](#contact).
 
@@ -24,6 +27,7 @@ La base juridique de ce traitement est l’article 6(1)(f) du RGPD — mon inté
 ## Cookies, publicités et suivi
 Ce site web :  
 - Ne dépose **aucun cookie**  
+- Enregistre uniquement votre **choix de langue** localement dans votre navigateur (stockage local) lorsque vous sélectionnez une langue ; il n’est jamais transmis et vous pouvez le supprimer à tout moment dans les paramètres de votre navigateur  
 - N’utilise **aucune analyse ni suivi**  
 - N’affiche **aucune publicité**
 

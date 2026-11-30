@@ -15,6 +15,9 @@ Austria
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
   
 
+## Scope
+This privacy policy applies to the websites **michaeltroger.com** and **pdfwallet.app**, including all their subpages. In this policy, “this website” refers to both. The PDFWallet app itself is covered by its own [app privacy policy](https://pdfwallet.app/en/privacy/).
+
 ## What Data Is Processed
 I do not collect or store personal data from website visits myself. I also do not retain any server logs or connection data. If you contact me by email, I process your information as described in [Contact Form](#contact).
 
@@ -25,6 +28,7 @@ The legal basis for this processing is Article 6(1)(f) GDPR — my legitimate in
 ## Cookies, Ads & Tracking
 This website:  
 - Sets **no cookies**  
+- Only stores your **language choice** locally in your browser (local storage) when you select a language; it is never transmitted and you can delete it at any time in your browser settings  
 - Uses **no analytics or tracking**  
 - Shows **no advertisements**
 

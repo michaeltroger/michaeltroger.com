@@ -14,6 +14,9 @@ Kürnbergblick 1/2
 Österreich  
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
 
+## Geltungsbereich
+Diese Datenschutzerklärung gilt für die Websites **michaeltroger.com** und **pdfwallet.app** einschließlich aller Unterseiten. „Diese Website“ bezeichnet in dieser Erklärung beide. Für die App PDFWallet selbst gilt eine eigene [Datenschutzerklärung der App](https://pdfwallet.app/de/privacy/).
+
 ## Welche Daten verarbeitet werden
 Bei Besuchen dieser Website erhebe oder speichere ich selbst keine personenbezogenen Daten. Ebenso speichere ich keine Serverprotokolle oder Verbindungsdaten. Wenn Sie mich per E-Mail kontaktieren, verarbeite ich Ihre Angaben wie im Abschnitt [Kontaktformular](#contact) beschrieben.
 
@@ -24,6 +27,7 @@ Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO — mein 
 ## Cookies, Werbung & Tracking
 Diese Website:  
 - Setzt **keine Cookies**  
+- Speichert nur Ihre **Sprachauswahl** lokal in Ihrem Browser (Local Storage), wenn Sie eine Sprache auswählen; sie wird nie übertragen und kann jederzeit in den Browsereinstellungen gelöscht werden  
 - Verwendet **keine Analyse- oder Trackingtools**  
 - Zeigt **keine Werbung**
 
