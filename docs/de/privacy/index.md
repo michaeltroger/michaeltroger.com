@@ -15,7 +15,7 @@ Kürnbergblick 1/2
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
 
 ## Geltungsbereich
-Diese Datenschutzerklärung gilt für die Websites **michaeltroger.com** und **pdfwallet.app** einschließlich aller Unterseiten. „Diese Website“ bezeichnet in dieser Erklärung beide. Für die App PDFWallet selbst gilt eine eigene [Datenschutzerklärung der App](https://pdfwallet.app/de/privacy/).
+Diese Datenschutzerklärung gilt für die Websites **michaeltroger.com**, **pdfwallet.app** und **cyrillic.app** einschließlich aller Unterseiten. „Diese Websites“ bezeichnet in dieser Erklärung alle drei. Für die App PDFWallet selbst gilt eine eigene [Datenschutzerklärung der App](https://pdfwallet.app/de/privacy/). Für die App Kyrillisch Latein Umwandler selbst gilt eine eigene [Datenschutzerklärung der App](https://cyrillic.app/de/privacy/).
 
 ## Welche Daten verarbeitet werden
 Bei Besuchen dieser Website erhebe oder speichere ich selbst keine personenbezogenen Daten. Ebenso speichere ich keine Serverprotokolle oder Verbindungsdaten. Wenn Sie mich per E-Mail kontaktieren, verarbeite ich Ihre Angaben wie im Abschnitt [Kontaktformular](#contact) beschrieben.
@@ -27,7 +27,7 @@ Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO — mein 
 ## Cookies, Werbung & Tracking
 Diese Website:  
 - Setzt **keine Cookies**  
-- Speichert nur Ihre **Sprachauswahl** lokal in Ihrem Browser (Local Storage), wenn Sie eine Sprache auswählen; sie wird nie übertragen und kann jederzeit in den Browsereinstellungen gelöscht werden  
+- Nutzt den **lokalen Speicher Ihres Browsers** (Local Storage) nur, damit diese Websites wie erwartet funktionieren, zum Beispiel um Ihre Sprachauswahl und Einstellungen zu speichern und um zu entscheiden, wann Hinweise auf die mobilen Apps angezeigt werden; diese Daten **verlassen nie Ihr Gerät**: Sie werden weder an mich noch an Dritte gesendet und können jederzeit in den Browsereinstellungen gelöscht werden  
 - Verwendet **keine Analyse- oder Trackingtools**  
 - Zeigt **keine Werbung**
 

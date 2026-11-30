@@ -15,7 +15,7 @@ Kürnbergblick 1/2
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;  
 
 ## Âmbito de Aplicação
-Esta política de privacidade aplica-se aos sites **michaeltroger.com** e **pdfwallet.app**, incluindo todas as suas subpáginas. Nesta política, “este site” refere-se a ambos. A aplicação PDFWallet tem a sua própria [política de privacidade da aplicação](https://pdfwallet.app/pt/privacy/).
+Esta política de privacidade aplica-se aos sites **michaeltroger.com**, **pdfwallet.app** e **cyrillic.app**, incluindo todas as suas subpáginas. Nesta política, “estes sites” refere-se aos três. A aplicação PDFWallet tem a sua própria [política de privacidade da aplicação](https://pdfwallet.app/pt/privacy/). A aplicação Cirílico Latino Transliterador tem a sua própria [política de privacidade da aplicação](https://cyrillic.app/pt/privacy/).
 
 ## Que Dados São Processados
 Não recolho nem armazeno dados pessoais resultantes das visitas a este site. Também não mantenho registos de servidor ou dados de ligação. Se me contactar por e-mail, trato os seus dados conforme descrito no [Formulário de Contato](#contact).
@@ -27,7 +27,7 @@ A base legal para este processamento é o Artigo 6(1)(f) do RGPD — o meu inter
 ## Cookies, Publicidade e Rastreamento
 Este site:  
 - **Não utiliza cookies**  
-- Guarda apenas a sua **escolha de idioma** localmente no seu navegador (armazenamento local) quando seleciona um idioma; nunca é transmitida e pode apagá-la a qualquer momento nas definições do navegador  
+- Usa o **armazenamento local do seu navegador** apenas para que estes sites funcionem como espera, por exemplo para memorizar a sua escolha de idioma e as suas definições, e para decidir quando mostrar sugestões sobre as aplicações móveis; estes dados **nunca saem do seu dispositivo**: não são enviados a mim nem a mais ninguém, e pode apagá-los a qualquer momento nas definições do navegador  
 - **Não usa análises nem rastreamento**  
 - **Não exibe publicidade**
 

@@ -16,7 +16,7 @@ Austria
   
 
 ## Scope
-This privacy policy applies to the websites **michaeltroger.com** and **pdfwallet.app**, including all their subpages. In this policy, “this website” refers to both. The PDFWallet app itself is covered by its own [app privacy policy](https://pdfwallet.app/en/privacy/).
+This privacy policy applies to the websites **michaeltroger.com**, **pdfwallet.app** and **cyrillic.app**, including all their subpages. In this policy, “these websites” refers to all three. The PDFWallet app itself is covered by its own [app privacy policy](https://pdfwallet.app/en/privacy/). The Cyrillic Latin Transliterator app itself is covered by its own [app privacy policy](https://cyrillic.app/en/privacy/).
 
 ## What Data Is Processed
 I do not collect or store personal data from website visits myself. I also do not retain any server logs or connection data. If you contact me by email, I process your information as described in [Contact Form](#contact).
@@ -28,7 +28,7 @@ The legal basis for this processing is Article 6(1)(f) GDPR — my legitimate in
 ## Cookies, Ads & Tracking
 This website:  
 - Sets **no cookies**  
-- Only stores your **language choice** locally in your browser (local storage) when you select a language; it is never transmitted and you can delete it at any time in your browser settings  
+- Uses your **browser’s local storage** only so that these websites work as you expect, for example to remember your language choice and settings, and to decide when to show hints about the mobile apps; this data **never leaves your device**: it is not sent to me or anyone else, and you can delete it at any time in your browser settings  
 - Uses **no analytics or tracking**  
 - Shows **no advertisements**
 

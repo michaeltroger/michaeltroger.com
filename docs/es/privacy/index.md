@@ -15,7 +15,7 @@ Austria
 &#109;&#64;&#116;&#114;&#111;&#103;&#101;&#114;&#46;&#97;&#112;&#112;
 
 ## Ámbito de Aplicación
-Esta política de privacidad se aplica a los sitios web **michaeltroger.com** y **pdfwallet.app**, incluidas todas sus subpáginas. En esta política, «este sitio web» se refiere a ambos. La aplicación PDFWallet tiene su propia [política de privacidad de la aplicación](https://pdfwallet.app/es/privacy/).
+Esta política de privacidad se aplica a los sitios web **michaeltroger.com**, **pdfwallet.app** y **cyrillic.app**, incluidas todas sus subpáginas. En esta política, «estos sitios web» se refiere a los tres. La aplicación PDFWallet tiene su propia [política de privacidad de la aplicación](https://pdfwallet.app/es/privacy/). La aplicación Cirílico Latino Transliterador tiene su propia [política de privacidad de la aplicación](https://cyrillic.app/es/privacy/).
 
 ## Qué Datos Se Procesan
 No recopilo ni almaceno datos personales derivados de las visitas a este sitio web. Tampoco conservo registros del servidor ni datos de conexión. Si me contactas por correo electrónico, trato tus datos según se describe en [Formulario de Contacto](#contact).
@@ -27,7 +27,7 @@ La base legal para este procesamiento es el Artículo 6(1)(f) del RGPD — mi in
 ## Cookies, Publicidad y Seguimiento
 Este sitio web:  
 - **No utiliza cookies**  
-- Solo guarda tu **elección de idioma** localmente en tu navegador (almacenamiento local) cuando seleccionas un idioma; nunca se transmite y puedes eliminarla en cualquier momento desde la configuración de tu navegador  
+- Usa el **almacenamiento local de tu navegador** solo para que estos sitios web funcionen como esperas, por ejemplo para recordar tu elección de idioma y tus ajustes, y para decidir cuándo mostrar avisos sobre las aplicaciones móviles; estos datos **nunca salen de tu dispositivo**: no se envían ni a mí ni a nadie más, y puedes eliminarlos en cualquier momento desde la configuración de tu navegador  
 - **No usa análisis ni seguimiento**  
 - **No muestra publicidad**
 
