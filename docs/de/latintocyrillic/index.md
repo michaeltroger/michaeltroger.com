@@ -11,8 +11,9 @@ Ein Konverter von Latein zu Kyrillisch und zurück. Die App unterstützt serbisc
 <a href="https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Bei Google Play herunterladen" src="{% link images/googleplay.png %}"/></a>
 </div>
 
-## Online-Version: [cyrillic.app - kostenloser Online-Konverter von Latein zu Kyrillisch](https://cyrillic.app/convert)
-Weitere Funktionen gibt es in den Versionen für [iOS und macOS](https://apps.apple.com/app/cyrillic-to-latin/id6758277969) und [Android](https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic).
+[Kostenlosen Online-Konverter verwenden](https://cyrillic.app/convert){:.button-link}
+
+Die Apps bieten mehr Funktionen als die Online-Version.
 
 Unterstützte Alphabete und Standards:
 * **Serbisch, Mazedonisch, Montenegrinisch:** offizielle Alphabete; Mazedonisch zusätzlich ISO 9:1995 und GOST 7.79-2000 (System B)
@@ -23,9 +24,7 @@ Unterstützte Alphabete und Standards:
 
 *Nur Kyrillisch → Latein
 
-[Offizielle Website](https://cyrillic.app){:.button-link}
-
-[Datenschutzerklärung der App](https://cyrillic.app/privacy)
+[Mehr auf cyrillic.app](https://cyrillic.app) · [Datenschutzerklärung der App](https://cyrillic.app/privacy)
 {:.small-font}
 
 ## Erfolg

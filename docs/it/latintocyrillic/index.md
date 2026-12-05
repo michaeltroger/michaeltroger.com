@@ -11,8 +11,9 @@ Un convertitore dal latino al cirillico e viceversa. Supporta l’alfabeto serbo
 <a href="https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Disponibile su Google Play" src="{% link images/googleplay.png %}"/></a>
 </div>
 
-## Versione online: [cyrillic.app - convertitore gratuito dal latino al cirillico](https://cyrillic.app/convert)
-Altre funzionalità sono disponibili nelle versioni [iOS e macOS](https://apps.apple.com/app/cyrillic-to-latin/id6758277969) e [Android](https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic).
+[Usa il convertitore online gratuito](https://cyrillic.app/convert){:.button-link}
+
+Le app offrono più funzionalità rispetto alla versione online.
 
 Alfabeti e standard supportati:
 * **Serbo, macedone e montenegrino:** alfabeti ufficiali; per il macedone sono supportati anche ISO 9:1995 e GOST 7.79-2000 (sistema B)
@@ -23,9 +24,7 @@ Alfabeti e standard supportati:
 
 *Solo dal cirillico al latino
 
-[Sito ufficiale](https://cyrillic.app){:.button-link}
-
-[Informativa sulla privacy dell'app](https://cyrillic.app/privacy)
+[Scopri di più su cyrillic.app](https://cyrillic.app) · [Informativa sulla privacy dell'app](https://cyrillic.app/privacy)
 {:.small-font}
 
 ## Successo
