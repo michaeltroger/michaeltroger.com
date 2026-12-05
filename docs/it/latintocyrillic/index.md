@@ -13,7 +13,7 @@ Un convertitore dal latino al cirillico e viceversa. Supporta l’alfabeto serbo
 
 [Usa il convertitore online gratuito](https://cyrillic.app/convert){:.button-link}
 
-Le app offrono più funzionalità rispetto alla versione online.
+Le app offrono più funzionalità rispetto alla versione online. [Scopri di più su cyrillic.app](https://cyrillic.app)
 
 Alfabeti e standard supportati:
 * **Serbo:** alfabeto ufficiale, ISO 9:1995
@@ -26,7 +26,7 @@ Alfabeti e standard supportati:
 
 *Solo dal cirillico al latino
 
-[Scopri di più su cyrillic.app](https://cyrillic.app) · [Informativa sulla privacy dell'app](https://cyrillic.app/privacy)
+[Informativa sulla privacy dell'app](https://cyrillic.app/privacy)
 {:.small-font}
 
 ## Successo

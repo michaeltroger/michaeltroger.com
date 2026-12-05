@@ -13,7 +13,7 @@ A Latin-to-Cyrillic and Cyrillic-to-Latin converter. It supports Serbian Azbuka,
 
 [Use the free online converter](https://cyrillic.app/convert){:.button-link}
 
-The apps offer more features than the online version.
+The apps offer more features than the online version. [More on cyrillic.app](https://cyrillic.app)
 
 Supported alphabets and standards:
 * **Serbian:** official alphabet, ISO 9:1995
@@ -26,7 +26,7 @@ Supported alphabets and standards:
 
 *Only Cyrillic → Latin
 
-[More on cyrillic.app](https://cyrillic.app) · [App Privacy Policy](https://cyrillic.app/privacy)
+[App Privacy Policy](https://cyrillic.app/privacy)
 {:.small-font}
 
 ## Success

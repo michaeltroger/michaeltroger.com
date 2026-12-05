@@ -13,7 +13,7 @@ Um conversor de latim para cirílico e de cirílico para latim. Suporta o alfabe
 
 [Usar o conversor online gratuito](https://cyrillic.app/convert){:.button-link}
 
-As aplicações oferecem mais funcionalidades do que a versão online.
+As aplicações oferecem mais funcionalidades do que a versão online. [Mais informações em cyrillic.app](https://cyrillic.app)
 
 Alfabetos e normas suportados:
 * **Sérvio:** alfabeto oficial, ISO 9:1995
@@ -26,7 +26,7 @@ Alfabetos e normas suportados:
 
 *Apenas do cirílico para o latino
 
-[Mais informações em cyrillic.app](https://cyrillic.app) · [Política de privacidade da app](https://cyrillic.app/privacy)
+[Política de privacidade da app](https://cyrillic.app/privacy)
 {:.small-font}
 
 ## Sucesso

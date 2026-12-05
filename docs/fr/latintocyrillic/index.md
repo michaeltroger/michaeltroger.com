@@ -13,7 +13,7 @@ Un convertisseur du latin vers le cyrillique et du cyrillique vers le latin. Il 
 
 [Utiliser le convertisseur en ligne gratuit](https://cyrillic.app/convert){:.button-link}
 
-Les applications offrent plus de fonctionnalités que la version en ligne.
+Les applications offrent plus de fonctionnalités que la version en ligne. [En savoir plus sur cyrillic.app](https://cyrillic.app)
 
 Alphabets et normes pris en charge :
 * **Serbe :** alphabet officiel, ISO 9:1995
@@ -26,7 +26,7 @@ Alphabets et normes pris en charge :
 
 *Uniquement du cyrillique vers le latin
 
-[En savoir plus sur cyrillic.app](https://cyrillic.app) · [Politique de confidentialité de l'app](https://cyrillic.app/privacy)
+[Politique de confidentialité de l'app](https://cyrillic.app/privacy)
 {:.small-font}
 
 ## Succès

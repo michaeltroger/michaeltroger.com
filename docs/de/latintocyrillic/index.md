@@ -13,7 +13,7 @@ Ein Konverter von Latein zu Kyrillisch und zurück. Die App unterstützt serbisc
 
 [Kostenlosen Online-Konverter verwenden](https://cyrillic.app/convert){:.button-link}
 
-Die Apps bieten mehr Funktionen als die Online-Version.
+Die Apps bieten mehr Funktionen als die Online-Version. [Mehr auf cyrillic.app](https://cyrillic.app)
 
 Unterstützte Alphabete und Standards:
 * **Serbisch:** offizielles Alphabet, ISO 9:1995
@@ -26,7 +26,7 @@ Unterstützte Alphabete und Standards:
 
 *Nur Kyrillisch → Latein
 
-[Mehr auf cyrillic.app](https://cyrillic.app) · [Datenschutzerklärung der App](https://cyrillic.app/privacy)
+[Datenschutzerklärung der App](https://cyrillic.app/privacy)
 {:.small-font}
 
 ## Erfolg

@@ -13,7 +13,7 @@ Un conversor de latín a cirílico y de cirílico a latín. Admite el alfabeto s
 
 [Usar el conversor en línea gratuito](https://cyrillic.app/convert){:.button-link}
 
-Las aplicaciones ofrecen más funciones que la versión en línea.
+Las aplicaciones ofrecen más funciones que la versión en línea. [Más información en cyrillic.app](https://cyrillic.app)
 
 Alfabetos y estándares admitidos:
 * **Serbio:** alfabeto oficial, ISO 9:1995
@@ -26,7 +26,7 @@ Alfabetos y estándares admitidos:
 
 *Solo del cirílico al latino
 
-[Más información en cyrillic.app](https://cyrillic.app) · [Política de privacidad de la app](https://cyrillic.app/privacy)
+[Política de privacidad de la app](https://cyrillic.app/privacy)
 {:.small-font}
 
 ## Éxito
