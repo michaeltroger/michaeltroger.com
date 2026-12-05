@@ -14,7 +14,14 @@ A Latin-to-Cyrillic and Cyrillic-to-Latin converter. It supports Serbian Azbuka,
 ## Online version: [cyrillic.app - Free Online Latin-To-Cyrillic Converter](https://cyrillic.app/convert)
 More features are available in the [iOS, macOS](https://apps.apple.com/app/cyrillic-to-latin/id6758277969) and [Android](https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic) versions.
 
-Supported alphabets: Serbian; Serbian, Belarusian, Bulgarian, Macedonian, Montenegrin, Russian and Ukrainian (ISO 9:1995).
+Supported alphabets and standards:
+* **Serbian, Macedonian, Montenegrin:** official alphabets; Macedonian also ISO 9:1995 and GOST 7.79-2000 (System B)
+* **Russian:** ISO 9:1995, GOST 7.79-2000 (System B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (passports)
+* **Ukrainian:** ISO 9:1995, GOST 7.79-2000 (System B), DSTU 9112:2021 (Systems A and B), KMU Resolution No. 55\*
+* **Belarusian:** ISO 9:1995, GOST 7.79-2000 (System B), Instructions 2007\* and 2023\*
+* **Bulgarian:** ISO 9:1995, GOST 7.79-2000 (System B), Streamlined System 2009\*
+
+*Only Cyrillic → Latin
 
 [Official Website](https://cyrillic.app){:.button-link}
 

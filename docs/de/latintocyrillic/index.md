@@ -14,7 +14,14 @@ Ein Konverter von Latein zu Kyrillisch und zurück. Die App unterstützt serbisc
 ## Online-Version: [cyrillic.app - kostenloser Online-Konverter von Latein zu Kyrillisch](https://cyrillic.app/convert)
 Weitere Funktionen gibt es in den Versionen für [iOS und macOS](https://apps.apple.com/app/cyrillic-to-latin/id6758277969) und [Android](https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic).
 
-Enthaltene Alphabete: Serbisch; Serbisch, Belarussisch, Bulgarisch, Mazedonisch, Montenegrinisch, Russisch und Ukrainisch (ISO 9:1995).
+Unterstützte Alphabete und Standards:
+* **Serbisch, Mazedonisch, Montenegrinisch:** offizielle Alphabete; Mazedonisch zusätzlich ISO 9:1995 und GOST 7.79-2000 (System B)
+* **Russisch:** ISO 9:1995, GOST 7.79-2000 (System B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (Reisepässe)
+* **Ukrainisch:** ISO 9:1995, GOST 7.79-2000 (System B), DSTU 9112:2021 (System A und B), KMU-Resolution Nr. 55\*
+* **Belarussisch:** ISO 9:1995, GOST 7.79-2000 (System B), Instruktionen 2007\* und 2023\*
+* **Bulgarisch:** ISO 9:1995, GOST 7.79-2000 (System B), Streamlined-System 2009\*
+
+*Nur Kyrillisch → Latein
 
 [Offizielle Website](https://cyrillic.app){:.button-link}
 

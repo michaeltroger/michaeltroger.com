@@ -14,7 +14,14 @@ Un convertitore dal latino al cirillico e viceversa. Supporta l’alfabeto serbo
 ## Versione online: [cyrillic.app - convertitore gratuito dal latino al cirillico](https://cyrillic.app/convert)
 Altre funzionalità sono disponibili nelle versioni [iOS e macOS](https://apps.apple.com/app/cyrillic-to-latin/id6758277969) e [Android](https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic).
 
-Alfabeti inclusi: serbo; serbo, bielorusso, bulgaro, macedone, montenegrino, russo e ucraino (ISO 9:1995).
+Alfabeti e standard supportati:
+* **Serbo, macedone e montenegrino:** alfabeti ufficiali; per il macedone sono supportati anche ISO 9:1995 e GOST 7.79-2000 (sistema B)
+* **Russo:** ISO 9:1995, GOST 7.79-2000 (sistema B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (passaporti)
+* **Ucraino:** ISO 9:1995, GOST 7.79-2000 (sistema B), DSTU 9112:2021 (sistemi A e B), risoluzione n. 55 del CMU\*
+* **Bielorusso:** ISO 9:1995, GOST 7.79-2000 (sistema B), istruzioni del 2007\* e del 2023\*
+* **Bulgaro:** ISO 9:1995, GOST 7.79-2000 (sistema B), sistema semplificato del 2009\*
+
+*Solo dal cirillico al latino
 
 [Sito ufficiale](https://cyrillic.app){:.button-link}
 

@@ -14,7 +14,14 @@ Um conversor de latim para cirílico e de cirílico para latim. Suporta o alfabe
 ## Versão online: [cyrillic.app - conversor gratuito de latim para cirílico](https://cyrillic.app/convert)
 Mais funcionalidades estão disponíveis nas versões para [iOS e macOS](https://apps.apple.com/app/cyrillic-to-latin/id6758277969) e [Android](https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic).
 
-Alfabetos incluídos: sérvio; sérvio, bielorrusso, búlgaro, macedónio, montenegrino, russo e ucraniano (ISO 9:1995).
+Alfabetos e normas suportados:
+* **Sérvio, macedónio e montenegrino:** alfabetos oficiais; o macedónio também suporta ISO 9:1995 e GOST 7.79-2000 (Sistema B)
+* **Russo:** ISO 9:1995, GOST 7.79-2000 (Sistema B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (passaportes)
+* **Ucraniano:** ISO 9:1995, GOST 7.79-2000 (Sistema B), DSTU 9112:2021 (Sistemas A e B), Resolução n.º 55 do CMU\*
+* **Bielorrusso:** ISO 9:1995, GOST 7.79-2000 (Sistema B), instruções de 2007\* e 2023\*
+* **Búlgaro:** ISO 9:1995, GOST 7.79-2000 (Sistema B), sistema simplificado de 2009\*
+
+*Apenas do cirílico para o latino
 
 [Site oficial](https://cyrillic.app){:.button-link}
 
