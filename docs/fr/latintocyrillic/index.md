@@ -16,7 +16,9 @@ Un convertisseur du latin vers le cyrillique et du cyrillique vers le latin. Il 
 Les applications offrent plus de fonctionnalités que la version en ligne.
 
 Alphabets et normes pris en charge :
-* **Serbe, macédonien et monténégrin :** alphabets officiels ; le macédonien prend également en charge ISO 9:1995 et GOST 7.79-2000 (système B)
+* **Serbe :** alphabet officiel, ISO 9:1995
+* **Macédonien :** alphabet officiel, ISO 9:1995, GOST 7.79-2000 (système B)
+* **Monténégrin :** alphabet officiel
 * **Russe :** ISO 9:1995, GOST 7.79-2000 (système B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (passeports)
 * **Ukrainien :** ISO 9:1995, GOST 7.79-2000 (système B), DSTU 9112:2021 (systèmes A et B), résolution n° 55 du CMU\*
 * **Biélorusse :** ISO 9:1995, GOST 7.79-2000 (système B), instructions de 2007\* et 2023\*

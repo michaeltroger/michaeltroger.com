@@ -16,7 +16,9 @@ A Latin-to-Cyrillic and Cyrillic-to-Latin converter. It supports Serbian Azbuka,
 The apps offer more features than the online version.
 
 Supported alphabets and standards:
-* **Serbian, Macedonian, Montenegrin:** official alphabets; Macedonian also ISO 9:1995 and GOST 7.79-2000 (System B)
+* **Serbian:** official alphabet, ISO 9:1995
+* **Macedonian:** official alphabet, ISO 9:1995, GOST 7.79-2000 (System B)
+* **Montenegrin:** official alphabet
 * **Russian:** ISO 9:1995, GOST 7.79-2000 (System B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (passports)
 * **Ukrainian:** ISO 9:1995, GOST 7.79-2000 (System B), DSTU 9112:2021 (Systems A and B), KMU Resolution No. 55\*
 * **Belarusian:** ISO 9:1995, GOST 7.79-2000 (System B), Instructions 2007\* and 2023\*

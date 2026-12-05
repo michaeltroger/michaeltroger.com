@@ -16,7 +16,9 @@ Um conversor de latim para cirílico e de cirílico para latim. Suporta o alfabe
 As aplicações oferecem mais funcionalidades do que a versão online.
 
 Alfabetos e normas suportados:
-* **Sérvio, macedónio e montenegrino:** alfabetos oficiais; o macedónio também suporta ISO 9:1995 e GOST 7.79-2000 (Sistema B)
+* **Sérvio:** alfabeto oficial, ISO 9:1995
+* **Macedónio:** alfabeto oficial, ISO 9:1995, GOST 7.79-2000 (Sistema B)
+* **Montenegrino:** alfabeto oficial
 * **Russo:** ISO 9:1995, GOST 7.79-2000 (Sistema B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (passaportes)
 * **Ucraniano:** ISO 9:1995, GOST 7.79-2000 (Sistema B), DSTU 9112:2021 (Sistemas A e B), Resolução n.º 55 do CMU\*
 * **Bielorrusso:** ISO 9:1995, GOST 7.79-2000 (Sistema B), instruções de 2007\* e 2023\*

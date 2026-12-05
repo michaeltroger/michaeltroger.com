@@ -16,7 +16,9 @@ Un conversor de latín a cirílico y de cirílico a latín. Admite el alfabeto s
 Las aplicaciones ofrecen más funciones que la versión en línea.
 
 Alfabetos y estándares admitidos:
-* **Serbio, macedonio y montenegrino:** alfabetos oficiales; el macedonio también ISO 9:1995 y GOST 7.79-2000 (Sistema B)
+* **Serbio:** alfabeto oficial, ISO 9:1995
+* **Macedonio:** alfabeto oficial, ISO 9:1995, GOST 7.79-2000 (Sistema B)
+* **Montenegrino:** alfabeto oficial
 * **Ruso:** ISO 9:1995, GOST 7.79-2000 (Sistema B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (pasaportes)
 * **Ucraniano:** ISO 9:1995, GOST 7.79-2000 (Sistema B), DSTU 9112:2021 (sistemas A y B), Resolución n.º 55 del CMU\*
 * **Bielorruso:** ISO 9:1995, GOST 7.79-2000 (Sistema B), instrucciones de 2007\* y 2023\*

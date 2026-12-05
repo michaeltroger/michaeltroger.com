@@ -16,7 +16,9 @@ Un convertitore dal latino al cirillico e viceversa. Supporta l’alfabeto serbo
 Le app offrono più funzionalità rispetto alla versione online.
 
 Alfabeti e standard supportati:
-* **Serbo, macedone e montenegrino:** alfabeti ufficiali; per il macedone sono supportati anche ISO 9:1995 e GOST 7.79-2000 (sistema B)
+* **Serbo:** alfabeto ufficiale, ISO 9:1995
+* **Macedone:** alfabeto ufficiale, ISO 9:1995, GOST 7.79-2000 (sistema B)
+* **Montenegrino:** alfabeto ufficiale
 * **Russo:** ISO 9:1995, GOST 7.79-2000 (sistema B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (passaporti)
 * **Ucraino:** ISO 9:1995, GOST 7.79-2000 (sistema B), DSTU 9112:2021 (sistemi A e B), risoluzione n. 55 del CMU\*
 * **Bielorusso:** ISO 9:1995, GOST 7.79-2000 (sistema B), istruzioni del 2007\* e del 2023\*

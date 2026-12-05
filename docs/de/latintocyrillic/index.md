@@ -16,7 +16,9 @@ Ein Konverter von Latein zu Kyrillisch und zurück. Die App unterstützt serbisc
 Die Apps bieten mehr Funktionen als die Online-Version.
 
 Unterstützte Alphabete und Standards:
-* **Serbisch, Mazedonisch, Montenegrinisch:** offizielle Alphabete; Mazedonisch zusätzlich ISO 9:1995 und GOST 7.79-2000 (System B)
+* **Serbisch:** offizielles Alphabet, ISO 9:1995
+* **Mazedonisch:** offizielles Alphabet, ISO 9:1995, GOST 7.79-2000 (System B)
+* **Montenegrinisch:** offizielles Alphabet
 * **Russisch:** ISO 9:1995, GOST 7.79-2000 (System B), GOST R 7.0.34-2014\*, BGN/PCGN\*, ICAO Doc 9303\* (Reisepässe)
 * **Ukrainisch:** ISO 9:1995, GOST 7.79-2000 (System B), DSTU 9112:2021 (System A und B), KMU-Resolution Nr. 55\*
 * **Belarussisch:** ISO 9:1995, GOST 7.79-2000 (System B), Instruktionen 2007\* und 2023\*
