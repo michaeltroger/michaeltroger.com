@@ -16,7 +16,7 @@ More features are available in the [iOS, macOS](https://apps.apple.com/app/cyril
 
 Supported alphabets: Serbian; Serbian, Belarusian, Bulgarian, Macedonian, Montenegrin, Russian and Ukrainian (ISO 9:1995).
 
-[Official Website](https://cyrillic.app)
+[Official Website](https://cyrillic.app){:.button-link}
 
 [App Privacy Policy](https://cyrillic.app/privacy)
 {:.small-font}

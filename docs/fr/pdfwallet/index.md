@@ -13,7 +13,7 @@ Les PDF sont enregistrés dans l’application, comme dans un portefeuille, et s
 <a href="https://play.google.com/store/apps/details?id=com.michaeltroger.gruenerpass&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Disponible sur Google Play" src="{% link images/googleplay.png %}"/></a>
 </div>
 
-[Site officiel](https://pdfwallet.app)
+[Site officiel](https://pdfwallet.app){:.button-link}
 
 [Politique de confidentialité de l'app](https://pdfwallet.app/privacy/)
 {:.small-font}

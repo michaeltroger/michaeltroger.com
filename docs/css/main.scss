@@ -169,6 +169,24 @@ a:not(:is([href^='/']), :is([href^='#']), :has(img))::after {
 .store-badges .apple {
     height: 55px;
 }
+.button-link {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 2px solid $light-link-color;
+    border-radius: 20px;
+    font-family: 'Helvetica', 'Arial', 'Sans-Serif';
+    font-weight: bold;
+}
+main a.button-link {
+    text-decoration: none;
+}
+a.button-link:hover {
+    background: $light-link-color;
+    color: white;
+}
+a.button-link:hover::after {
+    filter: invert(100%);
+}
 
 @media (max-width: 1200px) {
     body {
@@ -204,6 +222,19 @@ a:not(:is([href^='/']), :is([href^='#']), :has(img))::after {
 
   a {
     color: $dark-link-color;
+  }
+
+  .button-link {
+    border-color: $dark-link-color;
+  }
+
+  a.button-link:hover {
+    background: $dark-link-color;
+    color: $dark-background-color;
+  }
+
+  a.button-link:hover::after {
+    filter: none;
   }
 
   footer {

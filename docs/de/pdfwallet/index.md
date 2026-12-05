@@ -13,7 +13,7 @@ Die PDFs liegen direkt in der App, wie in einer Brieftasche, und sind dadurch le
 <a href="https://play.google.com/store/apps/details?id=com.michaeltroger.gruenerpass&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Bei Google Play herunterladen" src="{% link images/googleplay.png %}"/></a>
 </div>
 
-[Offizielle Website](https://pdfwallet.app)
+[Offizielle Website](https://pdfwallet.app){:.button-link}
 
 [Datenschutzerklärung der App](https://pdfwallet.app/privacy/)
 {:.small-font}

@@ -13,7 +13,7 @@ Os PDFs ficam guardados na própria aplicação, como numa carteira, e são fác
 <a href="https://play.google.com/store/apps/details?id=com.michaeltroger.gruenerpass&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Obter no Google Play" src="{% link images/googleplay.png %}"/></a>
 </div>
 
-[Site oficial](https://pdfwallet.app)
+[Site oficial](https://pdfwallet.app){:.button-link}
 
 [Política de privacidade da app](https://pdfwallet.app/privacy/)
 {:.small-font}

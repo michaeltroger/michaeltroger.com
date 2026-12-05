@@ -13,7 +13,7 @@ PDFs are stored inside the app, like in a wallet, so they are easy to find. The 
 <a href="https://play.google.com/store/apps/details?id=com.michaeltroger.gruenerpass&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Get it on Google Play" src="{% link images/googleplay.png %}"/></a>
 </div>
 
-[Official Website](https://pdfwallet.app)
+[Official Website](https://pdfwallet.app){:.button-link}
 
 [App Privacy Policy](https://pdfwallet.app/privacy/)
 {:.small-font}

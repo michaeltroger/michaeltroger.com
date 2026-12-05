@@ -16,7 +16,7 @@ Mais funcionalidades estão disponíveis nas versões para [iOS e macOS](https:/
 
 Alfabetos incluídos: sérvio; sérvio, bielorrusso, búlgaro, macedónio, montenegrino, russo e ucraniano (ISO 9:1995).
 
-[Site oficial](https://cyrillic.app)
+[Site oficial](https://cyrillic.app){:.button-link}
 
 [Política de privacidade da app](https://cyrillic.app/privacy)
 {:.small-font}
