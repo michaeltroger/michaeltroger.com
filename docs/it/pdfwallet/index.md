@@ -13,7 +13,10 @@ I PDF sono archiviati nell’app stessa, come in un portafoglio, e sono facili d
 <a href="https://play.google.com/store/apps/details?id=com.michaeltroger.gruenerpass&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Disponibile su Google Play" src="{% link images/googleplay.png %}"/></a>
 </div>
 
-[Informativa sulla privacy](https://pdfwallet.app/privacy/) / [Sito ufficiale](https://pdfwallet.app)
+[Sito ufficiale](https://pdfwallet.app)
+
+[Informativa sulla privacy dell'app](https://pdfwallet.app/privacy/)
+{:.small-font}
 
 ## Successo
 Con circa 150.000 download e un breve terzo posto tra le app in Austria, è la mia app sviluppata privatamente di maggior successo.
