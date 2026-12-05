@@ -16,7 +16,7 @@ Altre funzionalità sono disponibili nelle versioni [iOS e macOS](https://apps.a
 
 Alfabeti inclusi: serbo; serbo, bielorusso, bulgaro, macedone, montenegrino, russo e ucraino (ISO 9:1995).
 
-[Informativa sulla privacy](https://cyrillic.app/privacy) / [Sito web](https://cyrillic.app)
+[Informativa sulla privacy](https://cyrillic.app/privacy) / [Sito ufficiale](https://cyrillic.app)
 
 ## Successo
 Con circa 50.000 download, la versione Android è una delle app più apprezzate del suo genere.

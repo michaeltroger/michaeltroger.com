@@ -16,7 +16,7 @@ Plus de fonctionnalités sont disponibles dans les versions [iOS et macOS](https
 
 Alphabets inclus : serbe ; serbe, biélorusse, bulgare, macédonien, monténégrin, russe et ukrainien (ISO 9:1995).
 
-[Politique de confidentialité](https://cyrillic.app/privacy) / [Site web](https://cyrillic.app)
+[Politique de confidentialité](https://cyrillic.app/privacy) / [Site officiel](https://cyrillic.app)
 
 ## Succès
 Avec environ 50 000 téléchargements, la version Android est l’une des applications les plus populaires de son genre.
