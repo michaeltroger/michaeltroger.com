@@ -10,8 +10,13 @@ Ein Konverter von Latein zu Kyrillisch und zurück. Die App unterstützt serbisc
 <a href="https://apps.apple.com/app/cyrillic-to-latin/id6758277969"><img class="apple" src="{% link images/appstore.svg %}" alt="Im App Store laden"></a>
 <a href="https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Bei Google Play herunterladen" src="{% link images/googleplay.png %}"/></a>
 </div>
-
 [Kostenlosen Online-Konverter verwenden](https://cyrillic.app/convert){:.button-link}
+
+<div class="builtineu-badge">
+<a href="https://builtineu.eu/products/cyrillic-latin-transliterator" target="_blank" rel="noopener">
+  <img src="{% link images/built_in_eu.svg %}" alt="Made in Europe: Cyrillic Latin Transliterator, listed on Built in EU" width="121" height="32" loading="lazy" decoding="async" />
+</a>
+</div>
 
 Die Apps bieten mehr Funktionen als die Online-Version. [Mehr auf cyrillic.app](https://cyrillic.app)
 

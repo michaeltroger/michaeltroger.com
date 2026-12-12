@@ -169,6 +169,13 @@ a:not(:is([href^='/']), :is([href^='#']), :has(img))::after {
 .store-badges .apple {
     height: 55px;
 }
+.builtineu-badge {
+    margin-top: 16px;
+}
+.builtineu-badge img {
+    width: 121px;
+    height: 32px;
+}
 .button-link {
     display: inline-block;
     padding: 8px 18px;

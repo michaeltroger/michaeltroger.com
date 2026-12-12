@@ -10,8 +10,13 @@ A Latin-to-Cyrillic and Cyrillic-to-Latin converter. It supports Serbian Azbuka,
 <a href="https://apps.apple.com/app/cyrillic-to-latin/id6758277969"><img class="apple" src="{% link images/appstore.svg %}" alt="Download on the App Store"></a>
 <a href="https://play.google.com/store/apps/details?id=at.mikenet.serbianlatintocyrillic&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Get it on Google Play" src="{% link images/googleplay.png %}"/></a>
 </div>
-
 [Use the free online converter](https://cyrillic.app/convert){:.button-link}
+
+<div class="builtineu-badge">
+<a href="https://builtineu.eu/products/cyrillic-latin-transliterator" target="_blank" rel="noopener">
+  <img src="{% link images/built_in_eu.svg %}" alt="Made in Europe: Cyrillic Latin Transliterator, listed on Built in EU" width="121" height="32" loading="lazy" decoding="async" />
+</a>
+</div>
 
 The apps offer more features than the online version. [More on cyrillic.app](https://cyrillic.app)
 

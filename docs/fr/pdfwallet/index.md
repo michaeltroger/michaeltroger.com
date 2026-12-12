@@ -12,8 +12,13 @@ Les PDF sont enregistrés dans l’application, comme dans un portefeuille, et s
 <a href="https://apps.apple.com/app/6767864357"><img class="apple" src="{% link images/appstore.svg %}" alt="Télécharger dans l’App Store"></a>
 <a href="https://play.google.com/store/apps/details?id=com.michaeltroger.gruenerpass&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Disponible sur Google Play" src="{% link images/googleplay.png %}"/></a>
 </div>
-
 [Site officiel](https://pdfwallet.app){:.button-link}
+
+<div class="builtineu-badge">
+<a href="https://builtineu.eu/products/pdfwallet" target="_blank" rel="noopener">
+  <img src="{% link images/built_in_eu.svg %}" alt="Made in Europe: PDFWallet, listed on Built in EU" width="121" height="32" loading="lazy" decoding="async" />
+</a>
+</div>
 
 [Politique de confidentialité de l'app](https://pdfwallet.app/privacy/)
 {:.small-font}

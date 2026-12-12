@@ -12,8 +12,13 @@ Die PDFs liegen direkt in der App, wie in einer Brieftasche, und sind dadurch le
 <a href="https://apps.apple.com/app/6767864357"><img class="apple" src="{% link images/appstore.svg %}" alt="Im App Store laden"></a>
 <a href="https://play.google.com/store/apps/details?id=com.michaeltroger.gruenerpass&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Bei Google Play herunterladen" src="{% link images/googleplay.png %}"/></a>
 </div>
-
 [Offizielle Website](https://pdfwallet.app){:.button-link}
+
+<div class="builtineu-badge">
+<a href="https://builtineu.eu/products/pdfwallet" target="_blank" rel="noopener">
+  <img src="{% link images/built_in_eu.svg %}" alt="Made in Europe: PDFWallet, listed on Built in EU" width="121" height="32" loading="lazy" decoding="async" />
+</a>
+</div>
 
 [Datenschutzerklärung der App](https://pdfwallet.app/privacy/)
 {:.small-font}
